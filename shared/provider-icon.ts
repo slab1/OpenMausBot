@@ -1,6 +1,6 @@
 export const PROVIDER_ICON_PRESETS = [
   "openai", "anthropic", "google", "azure", "aws", "xai", "deepseek",
-  "meta", "mistral", "qwen", "moonshot", "cohere", "openrouter", "ollama", "zai",
+  "meta", "mistral", "qwen", "moonshot", "cohere", "openrouter", "ollama", "zai", "nvidia",
 ] as const;
 
 export type ProviderIconPreset = typeof PROVIDER_ICON_PRESETS[number];
@@ -29,6 +29,7 @@ export const PROVIDER_ICON_LABELS: Record<ProviderIconPreset, string> = {
   openrouter: "OpenRouter",
   ollama: "Ollama",
   zai: "GLM (Z.ai)",
+  nvidia: "NVIDIA",
 };
 
 const MODEL_PROVIDER_PRESETS: Readonly<Record<string, ProviderIconPreset>> = {
@@ -37,6 +38,7 @@ const MODEL_PROVIDER_PRESETS: Readonly<Record<string, ProviderIconPreset>> = {
   xai: "xai", "x-ai": "xai", deepseek: "deepseek", meta: "meta", "meta-llama": "meta", mistral: "mistral", mistralai: "mistral",
   qwen: "qwen", alibaba: "qwen", moonshot: "moonshot", moonshotai: "moonshot", cohere: "cohere", openrouter: "openrouter", ollama: "ollama",
   zai: "zai", "z-ai": "zai", zhipu: "zai", zhipuai: "zai",
+  nvidia: "nvidia",
 };
 
 /** The preset mark for a model catalog's upstream provider id ("google", "x-ai", "amazon-bedrock"), or null when none fits. */
